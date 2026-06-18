@@ -6,7 +6,7 @@ const TOPICS = [
     slug: "place-value",
     title: "Place Value & Number",
     summary: "Reading, writing, comparing and rounding large numbers, including negative numbers.",
-    youtubeId: null,
+    youtubeId: "6dWBGfH55RM",
     sections: [
       {
         heading: "What is place value?",
@@ -42,7 +42,7 @@ const TOPICS = [
     slug: "four-operations",
     title: "Addition, Subtraction, Multiplication & Division",
     summary: "Formal written methods for all four operations with whole numbers, including long division and long multiplication.",
-    youtubeId: null,
+    youtubeId: "bW0V1yBt67Q",
     sections: [
       {
         heading: "Column addition & subtraction",
@@ -79,7 +79,7 @@ const TOPICS = [
     slug: "fractions",
     title: "Fractions",
     summary: "Simplifying, comparing, and calculating with fractions, including adding, subtracting, multiplying and dividing.",
-    youtubeId: null,
+    youtubeId: "nMBsc2KRQZI",
     sections: [
       {
         heading: "Equivalent fractions & simplifying",
@@ -115,7 +115,7 @@ const TOPICS = [
     slug: "decimals-percentages",
     title: "Decimals, Percentages & Ratio",
     summary: "Converting between fractions, decimals and percentages, and calculating percentages of amounts.",
-    youtubeId: null,
+    youtubeId: "9QKc5bZPLv0",
     sections: [
       {
         heading: "Converting between forms",
@@ -146,7 +146,7 @@ const TOPICS = [
     slug: "algebra",
     title: "Algebra Basics",
     summary: "Using letters to represent unknown numbers, simple formulae, and solving equations.",
-    youtubeId: null,
+    youtubeId: "30S7WxKcPwg",
     sections: [
       {
         heading: "Expressions and substitution",
@@ -176,7 +176,7 @@ const TOPICS = [
     slug: "measurement",
     title: "Measurement",
     summary: "Converting units, calculating perimeter, area and volume, and working with time and money.",
-    youtubeId: null,
+    youtubeId: "Qv3EGzRmCYc",
     sections: [
       {
         heading: "Converting units",
@@ -206,7 +206,7 @@ const TOPICS = [
     slug: "geometry",
     title: "Properties of Shape",
     summary: "Angles, 2D and 3D shapes, symmetry, and coordinates including reflection and translation.",
-    youtubeId: null,
+    youtubeId: "ALcBC-p82Q0",
     sections: [
       {
         heading: "Angles",
@@ -236,7 +236,7 @@ const TOPICS = [
     slug: "statistics",
     title: "Statistics",
     summary: "Reading and interpreting tables, bar charts, line graphs and pie charts, and calculating the mean.",
-    youtubeId: null,
+    youtubeId: "x8oPXIrLMc0",
     sections: [
       {
         heading: "Reading charts and tables",

@@ -39,7 +39,10 @@
       <h1>${topic.title}</h1>
       <p>${topic.summary}</p>
 
-      <div class="card">${videoHtml}</div>
+      <div class="card">
+        ${videoHtml}
+        ${topic.youtubeId ? `<p style="text-align:right;color:var(--muted);font-size:.85rem;margin:.5rem 0 0;">Video credit: <a href="https://corbettmaths.com" target="_blank" rel="noopener">Corbett Maths</a></p>` : ""}
+      </div>
 
       ${topic.sections.map(s => `
         <div class="card section-block">

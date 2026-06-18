@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exam Mode | Bright Sparks Maths</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main>
+  <h1>Exam-Style Paper</h1>
+  <p>A timed paper mixing every topic, just like a real test. Work through each question carefully —
+    you won't see whether you were right until the end.</p>
+
+  <div id="setup-card" class="card">
+    <h3>Paper length</h3>
+    <div class="mode-select">
+      <label><input type="radio" name="length" value="10" checked> Short paper (10 questions, 8 minutes)</label>
+      <label><input type="radio" name="length" value="20"> Full paper (20 questions, 16 minutes)</label>
+    </div>
+    <div class="action-row">
+      <button class="btn" id="start-exam-btn">Start Exam</button>
+    </div>
+  </div>
+
+  <div id="exam-area" style="display:none;">
+    <div class="question-meta" style="margin-bottom:.5rem;">
+      <span id="exam-counter"></span>
+      <span class="timer" id="exam-timer"></span>
+    </div>
+    <div class="progress-bar-track"><div class="progress-bar-fill" id="exam-progress-fill" style="width:0%"></div></div>
+    <div class="question-card">
+      <div class="question-meta"><span id="exam-topic-label"></span></div>
+      <div class="question-text" id="exam-q-text"></div>
+      <input type="text" class="answer-input" id="exam-answer-input" placeholder="Type your answer here" autocomplete="off">
+      <div class="action-row">
+        <button class="btn secondary" id="exam-prev-btn">Previous</button>
+        <button class="btn" id="exam-next-btn">Next</button>
+        <button class="btn" id="exam-submit-btn" style="display:none;background:var(--accent);color:#2a1d05;">Submit Paper</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="exam-results" style="display:none;">
+    <div class="card score-summary">
+      <h2>Exam Complete!</h2>
+      <div class="big-score" id="exam-final-score"></div>
+      <p id="exam-final-text"></p>
+    </div>
+    <div class="card">
+      <h3>Review your answers</h3>
+      <ul class="review-list" id="exam-review-list"></ul>
+    </div>
+    <div class="action-row" style="justify-content:center;">
+      <button class="btn" id="exam-restart-btn">Take Another Paper</button>
+      <a class="btn secondary" href="practice.html">Back to Practice</a>
+    </div>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/topics.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/app.js"></script>
+<script src="js/exam.js"></script>
+</body>
+</html>

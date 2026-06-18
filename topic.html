@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Topic | Bright Sparks Maths</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main id="topic-main">
+  <p>Loading topic...</p>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/topics.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/app.js"></script>
+<script>
+  injectChrome("home");
+  const slug = getQueryParam("topic");
+  const topic = TOPICS.find(t => t.slug === slug);
+  const main = document.getElementById("topic-main");
+
+  if (!topic) {
+    main.innerHTML = `<p>Topic not found. <a href="index.html">Back to topics</a>.</p>`;
+  } else {
+    const videoHtml = topic.youtubeId
+      ? `<div class="video-wrap"><iframe src="https://www.youtube.com/embed/${topic.youtubeId}" title="${topic.title} video lesson" allowfullscreen></iframe></div>`
+      : `<div class="video-wrap"><div class="video-placeholder">
+           <div class="play-icon">▶</div>
+           <p>Video walkthrough coming soon for <strong>${topic.title}</strong>.</p>
+         </div></div>`;
+
+    main.innerHTML = `
+      <div class="breadcrumb"><a href="index.html">← All topics</a></div>
+      <h1>${topic.title}</h1>
+      <p>${topic.summary}</p>
+
+      <div class="card">${videoHtml}</div>
+
+      ${topic.sections.map(s => `
+        <div class="card section-block">
+          <h3>${s.heading}</h3>
+          <p>${s.body}</p>
+        </div>
+      `).join("")}
+
+      <div class="card key-points">
+        <h3>Key points to remember</h3>
+        <ul>${topic.keyPoints.map(k => `<li>${k}</li>`).join("")}</ul>
+      </div>
+
+      <div class="card" style="text-align:center;">
+        <h3>Ready to practise ${topic.title.toLowerCase()}?</h3>
+        <div class="action-row" style="justify-content:center;">
+          <a class="btn" href="practice.html?topic=${topic.slug}">Practice This Topic</a>
+          <a class="btn secondary" href="exam.html">Take a Full Exam</a>
+        </div>
+      </div>
+    `;
+  }
+</script>
+</body>
+</html>

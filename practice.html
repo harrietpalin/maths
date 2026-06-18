@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practice | Bright Sparks Maths</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main>
+  <h1>Practice Questions</h1>
+  <p id="practice-intro">Choose a topic (or mix them all) and work through questions at your own pace, with instant feedback.</p>
+
+  <div id="setup-card" class="card">
+    <h3>Choose a topic</h3>
+    <div id="topic-choice" class="mode-select"></div>
+    <div class="action-row">
+      <button class="btn" id="start-practice-btn">Start Practice</button>
+    </div>
+  </div>
+
+  <div id="practice-area" style="display:none;">
+    <div class="progress-bar-track"><div class="progress-bar-fill" id="progress-fill" style="width:0%"></div></div>
+    <div class="question-card">
+      <div class="question-meta">
+        <span id="q-counter"></span>
+        <span id="q-topic-label"></span>
+      </div>
+      <div class="question-text" id="q-text"></div>
+      <input type="text" class="answer-input" id="answer-input" placeholder="Type your answer here" autocomplete="off">
+      <div class="action-row">
+        <button class="btn" id="submit-answer-btn">Check Answer</button>
+        <button class="btn secondary" id="next-question-btn" disabled>Next Question</button>
+      </div>
+      <div id="feedback"></div>
+    </div>
+  </div>
+
+  <div id="results-area" style="display:none;" class="card score-summary">
+    <h2>Practice Complete!</h2>
+    <div class="big-score" id="final-score"></div>
+    <p id="final-score-text"></p>
+    <div class="action-row" style="justify-content:center;">
+      <button class="btn" id="restart-btn">Practice Again</button>
+      <a class="btn secondary" href="exam.html">Try Exam Mode</a>
+    </div>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="js/topics.js"></script>
+<script src="js/questions.js"></script>
+<script src="js/app.js"></script>
+<script src="js/practice.js"></script>
+</body>
+</html>
